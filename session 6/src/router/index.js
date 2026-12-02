@@ -16,7 +16,6 @@ export default defineRouter(() => {
       : createWebHashHistory
 
   const Router = createRouter({
-
     scrollBehavior: () => ({ left: 0, top: 0 }),
     routes,
     history: createHistory(import.meta.env.QUASAR_VUE_ROUTER_BASE),

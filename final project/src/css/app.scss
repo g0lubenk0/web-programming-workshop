@@ -1,0 +1,22 @@
+body {
+  background: #f5f7fa;
+}
+
+.q-page-container {
+  padding-bottom: 56px;
+}
+
+code {
+  background: rgba(0, 0, 0, 0.06);
+  border-radius: 3px;
+  padding: 1px 5px;
+  font-size: 90%;
+}
+
+.body--dark {
+  background: #121212;
+
+  code {
+    background: rgba(255, 255, 255, 0.12);
+  }
+}

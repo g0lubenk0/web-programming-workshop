@@ -53,7 +53,6 @@ function initial(name) {
       </div>
 
       <template v-else>
-
         <div class="row q-col-gutter-md q-mb-lg">
         <div class="col-6 col-md-3">
           <q-card flat bordered class="stat-card">

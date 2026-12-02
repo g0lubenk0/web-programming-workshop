@@ -4,7 +4,6 @@ import { nextTick, reactive, ref, watch } from 'vue'
 const show = defineModel({ type: Boolean, default: false })
 
 const props = defineProps({
-
   student: { type: Object, default: null },
 })
 
@@ -33,7 +32,6 @@ const gradeRules = [
 ]
 
 function onSubmit() {
-
   emit('save', {
     name: form.name.trim(),
     grade: Number(form.grade),

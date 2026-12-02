@@ -60,7 +60,6 @@ function quickGrade(row) {
     ok: { label: 'Сохранить', color: 'primary' },
     persistent: true,
   }).onOk((value) => {
-
     const raw = String(value ?? '').trim()
     const grade = Number(raw)
 

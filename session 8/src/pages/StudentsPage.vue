@@ -84,7 +84,6 @@ function confirmDeleteSelected() {
 }
 
 function confirmIds(ids) {
-
   $q.dialog({
     title: 'Удаление',
     message: `Удалить студентов (${ids.length})?`,

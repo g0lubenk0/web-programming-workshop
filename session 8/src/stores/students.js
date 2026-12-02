@@ -11,7 +11,6 @@ import {
 } from '../services/studentsApi'
 
 export const useStudentsStore = defineStore('students', () => {
-
   const students = ref([])
 
   const loading = ref(false)
@@ -24,7 +23,6 @@ export const useStudentsStore = defineStore('students', () => {
   const total = computed(() => students.value.length)
 
   const average = computed(() => {
-
     if (total.value === 0) return 0
 
     const sum = students.value.reduce(
@@ -66,7 +64,6 @@ export const useStudentsStore = defineStore('students', () => {
       error.value = errorMessage(e)
       return false
     } finally {
-
       loading.value = false
     }
   }
@@ -110,7 +107,6 @@ export const useStudentsStore = defineStore('students', () => {
 
   function removeStudents(ids) {
     return mutate(async () => {
-
       for (const id of ids) {
         await deleteStudent(id)
         students.value = students.value.filter((student) => student.id !== id)

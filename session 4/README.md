@@ -28,9 +28,9 @@ npm run dev
 
 ## Что использовал
 
-`q-layout`, `q-header`, `q-drawer`, `q-page-container`, `q-page`, `q-form`,
-`q-input`, `q-btn`, `q-card`, `q-list`, `q-badge`, `q-toggle` и сетку
-`col-12 col-sm-6 col-md-4`.
+Собрал всё на Quasar: общий макет с шапкой и меню, страницы через роутер,
+формы, карточки, списки и сетку. Свои кнопки и поля не рисовал — брал
+готовые компоненты.
 
 ## Скриншоты
 

@@ -1,7 +1,3 @@
-<script setup>
-
-</script>
-
 <template>
   <div class="panel">
     <div class="panel-header">

@@ -16,7 +16,6 @@ const routes = [
         meta: { title: 'Студенты' },
       },
       {
-
         path: 'students/:id',
         name: 'student',
         component: () => import('@/pages/StudentPage.vue'),

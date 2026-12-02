@@ -1,0 +1,124 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "Мастер и Маргарита",
+      "author": "Михаил Булгаков",
+      "genre": "Роман",
+      "year": 1967,
+      "pages": 480,
+      "rating": 5,
+      "issued": true,
+      "borrower": "Ирина Петрова",
+      "dueDate": "2026-12-18"
+    },
+    {
+      "id": 2,
+      "title": "Солярис",
+      "author": "Станислав Лем",
+      "genre": "Фантастика",
+      "year": 1961,
+      "pages": 320,
+      "rating": 5,
+      "issued": false,
+      "borrower": null,
+      "dueDate": null
+    },
+    {
+      "id": 3,
+      "title": "Убийство в «Восточном экспрессе»",
+      "author": "Агата Кристи",
+      "genre": "Детектив",
+      "year": 1934,
+      "pages": 288,
+      "rating": 4,
+      "issued": true,
+      "borrower": "Алексей Соколов",
+      "dueDate": "2026-11-27"
+    },
+    {
+      "id": 4,
+      "title": "Краткая история времени",
+      "author": "Стивен Хокинг",
+      "genre": "Научпоп",
+      "year": 1988,
+      "pages": 256,
+      "rating": 4,
+      "issued": false,
+      "borrower": null,
+      "dueDate": null
+    },
+    {
+      "id": 5,
+      "title": "Стихотворения и поэмы",
+      "author": "Анна Ахматова",
+      "genre": "Поэзия",
+      "year": 1961,
+      "pages": 224,
+      "rating": 5,
+      "issued": true,
+      "borrower": "Мария Орлова",
+      "dueDate": "2026-12-05"
+    },
+    {
+      "id": 6,
+      "title": "История Древнего Рима",
+      "author": "Сергей Ковалёв",
+      "genre": "История",
+      "year": 1948,
+      "pages": 512,
+      "rating": 3,
+      "issued": false,
+      "borrower": null,
+      "dueDate": null
+    },
+    {
+      "id": 7,
+      "title": "Маленький принц",
+      "author": "Антуан де Сент-Экзюпери",
+      "genre": "Детская",
+      "year": 1943,
+      "pages": 112,
+      "rating": 5,
+      "issued": false,
+      "borrower": null,
+      "dueDate": null
+    },
+    {
+      "id": 8,
+      "title": "Пикник на обочине",
+      "author": "Аркадий и Борис Стругацкие",
+      "genre": "Фантастика",
+      "year": 1972,
+      "pages": 256,
+      "rating": 5,
+      "issued": false,
+      "borrower": null,
+      "dueDate": null
+    },
+    {
+      "id": 9,
+      "title": "Дюна",
+      "author": "Фрэнк Герберт",
+      "genre": "Фантастика",
+      "year": 1965,
+      "pages": 608,
+      "rating": 4,
+      "issued": false,
+      "borrower": null,
+      "dueDate": null
+    },
+    {
+      "id": 10,
+      "title": "Ружья, микробы и сталь",
+      "author": "Джаред Даймонд",
+      "genre": "История",
+      "year": 1997,
+      "pages": 672,
+      "rating": 4,
+      "issued": true,
+      "borrower": "Ольга Смирнова",
+      "dueDate": "2026-12-20"
+    }
+  ]
+}

@@ -84,7 +84,6 @@ function confirmDelete(row) {
     ok: { label: 'Удалить', color: 'negative' },
     persistent: true,
   }).onOk(() => {
-
     students.value = students.value.filter((s) => s.id !== row.id)
 
     selected.value = selected.value.filter((s) => s.id !== row.id)
@@ -93,7 +92,6 @@ function confirmDelete(row) {
 }
 
 function confirmDeleteSelected() {
-
   const ids = selected.value.map((s) => s.id)
 
   $q.dialog({

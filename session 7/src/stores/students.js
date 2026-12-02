@@ -5,7 +5,6 @@ import { useLocalStorage } from '../composables/useLocalStorage'
 import { MAX_GRADE, PASS_GRADE, RAISE_STEP } from '../constants'
 
 export const useStudentsStore = defineStore('students', () => {
-
   const students = useLocalStorage('students', [
     { id: 1, name: 'Анна', grade: 80 },
     { id: 2, name: 'Борис', grade: 90 },
@@ -15,7 +14,6 @@ export const useStudentsStore = defineStore('students', () => {
   const total = computed(() => students.value.length)
 
   const average = computed(() => {
-
     if (total.value === 0) return 0
 
     const sum = students.value.reduce(

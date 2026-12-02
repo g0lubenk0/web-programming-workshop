@@ -4,7 +4,6 @@ import { nextTick, reactive, ref, watch } from 'vue'
 const show = defineModel({ type: Boolean, default: false })
 
 const props = defineProps({
-
   book: { type: Object, default: null },
 })
 
