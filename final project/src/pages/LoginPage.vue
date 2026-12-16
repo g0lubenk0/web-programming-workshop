@@ -97,11 +97,6 @@ async function onSubmit() {
       <div class="row q-col-gutter-lg items-center justify-center login-grid">
         <div class="col-12 col-md-6 login-intro">
           <h1 class="text-h5 q-mt-none q-mb-sm">Каталог библиотеки</h1>
-          <p class="text-body2 text-grey-8">
-            Итоговый проект: учёт книжного фонда с выдачей читателям.
-            Таблица с поиском и сортировкой, карточка книги, статистика
-            по жанрам, REST API на JSON Server и защита страниц.
-          </p>
 
           <div class="row q-gutter-xs q-mb-md">
             <q-chip dense square color="blue-1" text-color="primary">Vue 3</q-chip>
@@ -109,27 +104,6 @@ async function onSubmit() {
             <q-chip dense square color="deep-orange-1" text-color="deep-orange-8">Pinia</q-chip>
             <q-chip dense square color="grey-3" text-color="grey-9">REST API</q-chip>
           </div>
-
-          <q-list dense class="intro-list">
-            <q-item>
-              <q-item-section avatar>
-                <q-icon name="check_circle" color="positive" size="20px" />
-              </q-item-section>
-              <q-item-section>Содержательные страницы доступны только после входа</q-item-section>
-            </q-item>
-            <q-item>
-              <q-item-section avatar>
-                <q-icon name="check_circle" color="positive" size="20px" />
-              </q-item-section>
-              <q-item-section>После входа вы вернётесь на запрошенный адрес</q-item-section>
-            </q-item>
-            <q-item>
-              <q-item-section avatar>
-                <q-icon name="check_circle" color="positive" size="20px" />
-              </q-item-section>
-              <q-item-section>Вход учебный: логин и пароль проверяет store</q-item-section>
-            </q-item>
-          </q-list>
         </div>
 
         <div class="col-12 col-sm-9 col-md-5">
@@ -239,13 +213,6 @@ async function onSubmit() {
                   :disable="auth.loading"
                 />
               </q-form>
-            </q-card-section>
-
-            <q-card-section class="q-pt-none">
-              <div class="text-caption text-grey-7">
-                Настоящей проверки на сервере нет: JSON Server не умеет
-                авторизацию, поэтому вход — учебная имитация в Pinia-store.
-              </div>
             </q-card-section>
           </q-card>
         </div>

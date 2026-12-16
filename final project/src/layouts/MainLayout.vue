@@ -226,7 +226,6 @@ function logout() {
           </span>
         </div>
         <q-space />
-        <div class="text-caption gt-xs">Итоговый проект · Библиотека книг</div>
       </q-toolbar>
     </q-footer>
   </q-layout>

@@ -286,15 +286,6 @@ function openBook(book) {
             </q-tab-panel>
           </q-tab-panels>
         </q-card>
-
-        <div class="text-caption text-grey-7 q-mt-md">
-          Статистика считается по всему каталогу и не зависит от поиска
-          и страницы таблицы. Даты возврата:
-          <template v-if="overdueBooks.length">
-            самая старая просрочка — {{ formatDate(overdueBooks[0].dueDate) }}.
-          </template>
-          <template v-else>просрочек нет.</template>
-        </div>
       </template>
     </div>
   </q-page>

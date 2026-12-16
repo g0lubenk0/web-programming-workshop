@@ -295,10 +295,6 @@ function dueClass(book) {
       <div class="row items-center q-mb-md q-col-gutter-sm">
         <div class="col-12 col-md">
           <h1 class="text-h5 q-mt-none q-mb-xs">Каталог книг</h1>
-          <div class="text-subtitle2 text-grey-7">
-            Таблица с поиском, сортировкой и постраничным выводом — данные
-            с учебного REST API
-          </div>
         </div>
 
         <div class="col-12 col-md-auto">
@@ -387,8 +383,7 @@ function dueClass(book) {
           <div v-if="loaded" class="text-caption text-grey-7 q-mt-sm">
             Найдено записей:
             <span class="found-count text-weight-medium">{{ filteredCount }}</span>
-            из {{ total }}. Поиск и сортировка работают локально по уже
-            загруженному массиву.
+            из {{ total }}
           </div>
           <div v-else class="text-caption text-grey-7 q-mt-sm">
             Как только сервер ответит, здесь появится количество записей.
@@ -558,12 +553,6 @@ function dueClass(book) {
           </div>
         </template>
       </q-table>
-
-      <div class="text-caption text-grey-7 q-mt-md">
-        На узком экране таблица превращается в карточки: строка из семи
-        колонок на телефоне нечитаема. Кнопки удаления и выдачи остаются
-        в карточке книги.
-      </div>
 
       <BookDialog
         v-model="dialogOpen"
