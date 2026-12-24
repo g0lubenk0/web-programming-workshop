@@ -1,0 +1,99 @@
+:root {
+  --app-bg: #f5f7fa;
+  --app-muted: #5f6368;
+  --app-code-bg: rgba(0, 0, 0, 0.06);
+  --app-nav-active-bg: #e3f2fd;
+  --app-link: #1565c0;
+  --app-footer-bg: #eceff1;
+  --app-footer-text: #455a64;
+}
+
+body.body--dark {
+  --app-bg: #121212;
+  --app-muted: #b0bec5;
+  --app-code-bg: rgba(255, 255, 255, 0.1);
+  --app-nav-active-bg: rgba(144, 202, 249, 0.14);
+  --app-link: #90caf9;
+  --app-footer-bg: #1d1d1d;
+  --app-footer-text: #b0bec5;
+
+  color: #fff;
+}
+
+// В тёмной теме базовые brand-цвета Quasar слишком тёмные для мелкого
+// текста и иконок на почти чёрном фоне. Осветляем только текст;
+// заливки кнопок и бейджей продолжают использовать --q-primary.
+body.body--dark .text-primary {
+  color: #90caf9 !important;
+}
+
+.text-positive {
+  color: #2e7d32 !important;
+}
+
+body.body--dark .text-positive {
+  color: #81c784 !important;
+}
+
+.text-negative {
+  color: #c62828 !important;
+}
+
+body.body--dark .text-negative {
+  color: #ff8a80 !important;
+}
+
+.text-warning {
+  color: #8a5a00 !important;
+}
+
+body.body--dark .text-warning {
+  color: #ffd54f !important;
+}
+
+body {
+  background: var(--app-bg);
+}
+
+// Единый приглушённый цвет подписей: в отличие от text-grey-7 он
+// автоматически меняется вместе с темой.
+.text-muted {
+  color: var(--app-muted) !important;
+}
+
+code {
+  background: var(--app-code-bg);
+  border-radius: 3px;
+  padding: 1px 5px;
+  font-size: 90%;
+}
+
+.nav-link--active {
+  background: var(--app-nav-active-bg);
+  color: var(--app-link) !important;
+}
+
+.nav-link--active .q-icon {
+  color: var(--app-link) !important;
+}
+
+.theme-option--active {
+  color: var(--app-link);
+}
+
+.app-footer {
+  background: var(--app-footer-bg) !important;
+  color: var(--app-footer-text) !important;
+}
+
+.app-footer code {
+  background: var(--app-code-bg);
+}
+
+body.body--dark .q-card--bordered {
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.q-page-container {
+  padding-bottom: 56px;
+}
