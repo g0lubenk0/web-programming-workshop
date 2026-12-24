@@ -132,8 +132,13 @@ CSP в `index.html` разрешает подключение к любому HT
 переменной репозитория `API_URL` (Settings → Secrets and variables → Actions →
 Variables); без неё используется `http://localhost:3000`.
 
-Целевой адрес приложения:
+Приложение опубликовано и доступно по адресу:
 https://g0lubenk0.github.io/web-programming-workshop/
+
+Публикация проверена: GitHub Actions успешно выполнил сборку и deploy, сайт и
+его ассеты отдают 200 по HTTPS. В браузере без запущенного локального JSON
+Server страница входа открывается, а после попытки входа показывает
+«Не удалось связаться с сервером. Проверьте API.» — без белого экрана.
 
 > **Важно для демонстрации.** JSON Server работает только на компьютере
 > с `npm run api`. На GitHub Pages без публичного backend приложение
@@ -151,7 +156,7 @@ https://g0lubenk0.github.io/web-programming-workshop/
 | Вход и защита маршрутов, возврат на исходную ссылку | готово | `meta.requiresAuth`, `router.beforeEach`, `redirect` в `LoginPage.vue` |
 | Адаптивность минимум для двух ширин | готово | три представления: `q-table` (md+), карточки (sm), `q-list` (xs); проверены 360–1440 px |
 | Тёмная тема читаема на всех страницах | готово | `light`/`dark`/`auto` в `stores/ui.js`; проверены список, форма, карточка, вход, меню и уведомления |
-| Production-сборка без ошибок и рабочая ссылка | сборка готова; публикация — через workflow | `npm run build` → `dist/spa`; workflow `deploy-session-11.yml` |
+| Production-сборка без ошибок и рабочая ссылка | готово | `npm run build` → `dist/spa`; workflow `deploy-session-11.yml`; сайт открыт по HTTPS |
 | Структура: отдельный `src/api/`, Pinia для данных и авторизации, без запросов мимо store | готово | `src/api/index.js`, `students.js`, `auth.js`; `stores/students.js`, `stores/auth.js`, `stores/ui.js` |
 | Презентация с архитектурой и ответом про недоступный сервер | готово | [docs/architecture.md](docs/architecture.md), [docs/defense-questions.md](docs/defense-questions.md) |
 
@@ -184,3 +189,5 @@ Production-сборка под `/web-programming-workshop/`:
 ![Мобильный список](screenshots/students-mobile.png)
 
 ![О проекте и текущий API_URL](screenshots/about.png)
+
+![Опубликованная страница входа без локального JSON Server](screenshots/published-offline.png)

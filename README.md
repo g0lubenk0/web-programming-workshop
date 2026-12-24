@@ -40,4 +40,5 @@ npm run api
 ## Ещё
 
 - [docs/requirements](docs/requirements) — сами задания в `.docx`.
+- [Домашка 11 на GitHub Pages](https://g0lubenk0.github.io/web-programming-workshop/) — опубликованный интерфейс Student Management System (без локального JSON Server показывает понятную ошибку загрузки).
 - Автор: Артём Голубев, НИТУ МИСИС, 2 курс, программа «Веб-разработчик».
