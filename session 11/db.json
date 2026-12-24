@@ -1,0 +1,42 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Анна",
+      "grade": 80,
+      "group": "ИВТ-101",
+      "enrollmentDate": "2024-09-01",
+      "status": "active",
+      "expelledReason": "",
+      "leaveEndDate": ""
+    },
+    {
+      "id": 2,
+      "name": "Борис",
+      "grade": 90,
+      "group": "ИВТ-102",
+      "enrollmentDate": "2023-09-01",
+      "status": "leave",
+      "expelledReason": "",
+      "leaveEndDate": "2027-02-01"
+    },
+    {
+      "id": 3,
+      "name": "Вера",
+      "grade": 55,
+      "group": "ПИ-201",
+      "enrollmentDate": "2022-09-01",
+      "status": "expelled",
+      "expelledReason": "Не сдала сессию",
+      "leaveEndDate": ""
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "teacher",
+      "password": "12345",
+      "name": "Преподаватель"
+    }
+  ]
+}

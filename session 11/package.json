@@ -1,0 +1,53 @@
+{
+  "name": "quasar-session-11",
+  "version": "1.0.0",
+  "description": "Занятие 11. Сборка, публикация и подготовка проекта — production-сборка Student Management System",
+  "productName": "Управление студентами",
+  "author": "Голубев Артем",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "quasar dev",
+    "build": "quasar build",
+    "api": "json-server --watch db.json --port 3000",
+    "postinstall": "quasar prepare --silent"
+  },
+  "dependencies": {
+    "@quasar/extras": "^2.1.0",
+    "axios": "^1.21.1",
+    "pinia": "^4.1.0",
+    "quasar": "^2.35.6",
+    "vue": "^3.5.22",
+    "vue-router": "^5.0.6"
+  },
+  "devDependencies": {
+    "@quasar/app-vite": "^3.10.4",
+    "autoprefixer": "^10.4.27",
+    "json-server": "0.17.4",
+    "postcss": "^8.5.8"
+  },
+  "keywords": [
+    "quasar",
+    "quasar-app",
+    "quasar-cli",
+    "quasar-app-vite",
+    "vite",
+    "vue",
+    "vuejs",
+    "vue-router",
+    "pinia",
+    "axios",
+    "auth",
+    "rest-api",
+    "json-server",
+    "responsive",
+    "dark-mode",
+    "tabs",
+    "production-build",
+    "github-pages",
+    "hash-history"
+  ],
+  "engines": {
+    "node": ">= 26 || ^24 || ^22.12"
+  }
+}
